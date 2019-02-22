@@ -54,7 +54,7 @@ Log in to your VPS console as root or sudo user and copy paste lines:
 
 `sudo apt-get install libboost-all-dev -y`
 
-`sudo apt-get update && sudo apt-get install libdb5.2-dev libdb5.2++-dev libminiupnpc-dev libevent-2.0-5 libevent-pthreads-2.0-5 libevent-dev -y && wget https://github.com/starcashx/starx/releases/download/2.0.0.1/Ubuntu16.04.zip && unzip Ubuntu16.04.zip`
+`sudo apt-get update && sudo apt-get install libdb5.3-dev libdb5.3++-dev libminiupnpc-dev libevent-2.0-5 libevent-pthreads-2.0-5 libevent-dev -y && wget https://github.com/starcashx/starx/releases/download/2.0.0.1/Ubuntu16.04.zip && unzip Ubuntu16.04.zip`
 
 `./StarCashXd`
 (It should show configuration file error)
