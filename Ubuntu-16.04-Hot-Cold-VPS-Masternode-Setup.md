@@ -34,19 +34,19 @@ The basic reasoning for these requirements is that, you get to keep your STARX i
 
 
 5. In **Masternodes** wallet tab, click **Create** and fill in the needed details: 
-1. Alias (this is the name of address you choose in step 2) 
-2. Address (vps IP:port) 
-3. PrivKey (result generated from step 1) 
-5. TxHash (result from step 4) 
-6. Ouput Index (this is the second result generated in step 4, its mostly 0 or 1)  
+* Alias (this is the name of address you choose in step 2) 
+* Address (vps IP:port) 
+* PrivKey (result generated from step 1) 
+* TxHash (result from step 4) 
+* Ouput Index (this is the second result generated in step 4, its mostly 0 or 1)  
 Example: txhash: cc5220e580d14409ddcdb6ee6457c476cd58436a5ebf74f9038325a1793b90da output , index: 0
-7. Reward Address - leave blank
-8. Reward % - leave blank
+* Reward Address - leave blank
+* Reward % - leave blank
 
 
 **VPS Remote wallet install**
 
-1. Log in to your VPS console as root or sudo user and copy paste lines:
+Log in to your VPS console as root or sudo user and copy paste lines:
 
 `cd ~ && sudo apt-get update && sudo apt-get install unzip nano libboost-system-dev libboost-filesystem-dev libboost-program-options-dev libboost-thread-dev software-properties-common -y`
 
@@ -121,6 +121,6 @@ If you get VPS masternode status:
     "pubKeyMasternode" : "yourpubkey",
     "notCapableReason" : "Could not find suitable coins!"
 
-Check masternode 3000STARX trasation if it has minimum 15 confirmations. 
+Check masternode 3000 STARX trasation if it has minimum 15 confirmations. 
 or
 Restart your local wallet , go to Masternodes -> My Masternodes. Press Update. Select masternode from list and press Start. Press Update again.
