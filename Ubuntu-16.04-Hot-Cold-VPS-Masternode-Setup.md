@@ -66,7 +66,7 @@ Log in to your VPS console as root or sudo user and copy paste lines:
 
 Make the config look like this:
 
-`rpcuser=long random username
+` rpcuser=long random username
 
 rpcpassword=longer random password
 
@@ -82,7 +82,7 @@ maxconnections=256
 
 masternode=1
 
-masternodeprivkey=Result of Step 1 from Local Wallet Configuration`
+masternodeprivkey=Result of Step 1 from Local Wallet Configuration `
 
 Make sure to replace rpcuser and rpcpassword with your own.
 
@@ -103,9 +103,12 @@ In your local wallet,  go to Masternodes -> My Masternodes. Press Update.
 
 If you did the procedure to setup your local wallet, you should see your masternode so UNLOCK wallet if it is locked and press **Start all** and then Update again.
 
+
 You should see "Masternode is Running."
 
+
 You don't need to keep you local open now. 
+
 
 Your VPS "masternode status" command should show when it works fine.
     "status" : 9,
@@ -120,6 +123,7 @@ If you get VPS masternode status:
     "status" : 2,
     "pubKeyMasternode" : "yourpubkey",
     "notCapableReason" : "Could not find suitable coins!"
+
 
 Check masternode 3000 STARX trasation if it has minimum 15 confirmations. 
 or
