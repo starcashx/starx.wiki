@@ -48,7 +48,7 @@ Example: txhash: cc5220e580d14409ddcdb6ee6457c476cd58436a5ebf74f9038325a1793b90d
 
 Log in to your VPS console as root or sudo user and copy paste lines:
 
-`sudo apt-get update && sudo apt-get upgrade -y && sudo apt-get -y install build-essential libssl-dev libdb++-dev libboost-all-dev libcrypto++-dev libqrencode-dev libminiupnpc-dev libgmp-dev libgmp3-dev autoconf autogen automake libtool && wget https://github.com/starcashx/starx/releases/download/2.0.0.1/Ubuntu16.04.zip && unzip Ubuntu16.04.zip`
+`sudo apt-get update && sudo apt-get upgrade -y && sudo apt-get -y install nano build-essential libssl-dev libdb++-dev libboost-all-dev libcrypto++-dev libqrencode-dev libminiupnpc-dev libgmp-dev libgmp3-dev autoconf autogen automake libtool && wget https://github.com/starcashx/starx/releases/download/2.0.0.1/Ubuntu16.04.zip && unzip Ubuntu16.04.zip`
 
 `./StarCashXd`
 
