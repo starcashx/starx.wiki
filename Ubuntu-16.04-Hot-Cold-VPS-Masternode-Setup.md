@@ -66,23 +66,16 @@ Log in to your VPS console as root or sudo user and copy paste lines:
 
 Make the config look like this:
 
-` rpcuser=long random username
+`rpcuser=long random username`
+`rpcpassword=longer random password`
+`rpcallowip=127.0.0.1`
+`server=1`
+`daemon=1`
+`logtimestamps=1`
+`maxconnections=256`
+`masternode=1`
+`masternodeprivkey=Result of Step 1 from Local Wallet Configuration`
 
-rpcpassword=longer random password
-
-rpcallowip=127.0.0.1
-
-server=1
-
-daemon=1
-
-logtimestamps=1
-
-maxconnections=256
-
-masternode=1
-
-masternodeprivkey=Result of Step 1 from Local Wallet Configuration `
 
 Make sure to replace rpcuser and rpcpassword with your own.
 
