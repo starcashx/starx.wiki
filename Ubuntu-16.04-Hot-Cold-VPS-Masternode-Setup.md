@@ -7,7 +7,7 @@ This guide is for a single masternode, on a Ubuntu 16.04 64bit server (VPS) runn
 
 First the basic requirements:
 
-1. 3000STARX for MN Collateral
+1. 3000 STARX for MN Collateral
 
 2. A main computer (Your everyday computer) – This will run the control wallet, which holds your MN Collateral and can be turned on and off without affecting the masternode.
 
@@ -35,7 +35,7 @@ The basic reasoning for these requirements is that, you get to keep your STARX i
 
 5. In **Masternodes** wallet tab, click **Create** and fill in the needed details: 
 * Alias (this is the name of address you choose in step 2) 
-* Address (vps IP:port) 
+* Address (VPS's IP:port - default port is 21698) 
 * PrivKey (result generated from step 1) 
 * TxHash (result from step 4) 
 * Ouput Index (this is the second result generated in step 4, its mostly 0 or 1)  
