@@ -57,7 +57,7 @@ Step-by-step guide for starting multiple masternodes (3 masternodes in this exam
 
 10 - Enter "Alias" - "MN1" (do not use spaces and special charatcers)
 
-11 - Enter "Address" - "YOUREXTERNALIP:PORT" (your external white ip and port for masternode)
+11 - Enter "Address" - "YOUREXTERNALIP:PORT" (your external white ip and port for masternode, default port is 21698)
 
 12 - Enter "Privkey" - masternode private key you generated with "masternode genkey"
 
